@@ -1486,12 +1486,12 @@ msgid "JSON files {ext}"
 msgstr "Pliki JSON {ext}"
 
 #: jamovi/client/main/ribbon/appmenu.js:93
-msgid "jUPWR — dark"
-msgstr "jUPWR — ciemny"
+msgid "LOS-stat — dark"
+msgstr "LOS-stat — ciemny"
 
 #: jamovi/client/main/ribbon/appmenu.js:93
-msgid "jUPWR — light"
-msgstr "jUPWR — jasny"
+msgid "LOS-stat — light"
+msgstr "LOS-stat — jasny"
 
 #: jamovi/client/main/ribbon/annotationtab.js:140
 msgid "Justify"
